@@ -461,6 +461,42 @@ const videos = [
     "An introduction to the Root Test for determining whether an infinite series converges or diverges, including how to interpret the resulting limit."
 },
   {
+  course: "calculus-2",
+  courseName: "Calculus II",
+  page: "calculus-2.html",
+  id: "numerical-series-versus-power-series",
+  section: "Power Series",
+  topic: "Numerical Series versus Power Series",
+  title: "Numerical Series versus Power Series",
+  youtubeId: "h8Zh3CnW2Q0",
+  description:
+    "A comparison of numerical series and power series, highlighting how the presence of a variable changes the questions we ask about convergence."
+},
+  {
+  course: "calculus-2",
+  courseName: "Calculus II",
+  page: "calculus-2.html",
+  id: "finding-interval-of-convergence",
+  section: "Power Series",
+  topic: "Interval of Convergence",
+  title: "Finding Interval of Convergence",
+  youtubeId: "PxAYSLHbbqg",
+  description:
+    "A worked introduction to finding the interval of convergence of a power series, including determining the radius and checking the endpoints."
+},
+  {
+  course: "calculus-2",
+  courseName: "Calculus II",
+  page: "calculus-2.html",
+  id: "functions-as-power-series",
+  section: "Power Series",
+  topic: "Functions as Power Series",
+  title: "Functions as Power Series",
+  youtubeId: "tbQd-Kx46uY",
+  description:
+    "An introduction to representing functions as power series and using known series to build new power series representations."
+},
+  {
   course: "calculus-3",
   courseName: "Calculus III",
   page: "calculus-3.html",
