@@ -726,5 +726,77 @@ const videos = [
   youtubeId: "8fvzSYHrJ8E",
   description:
     "An introduction to cylindrical and spherical coordinate systems, including how points and equations are represented and related to Cartesian coordinates."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "double-integral-as-iterated-integrals",
+  section: "Double Integrals",
+  topic: "Iterated Integrals",
+  title: "Double Integral as Iterated Integrals",
+  youtubeId: "C3CGSGf0cRY",
+  description:
+    "An introduction to evaluating a double integral by expressing it as iterated integrals and integrating with respect to one variable at a time."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "double-integrals-over-rectangular-regions",
+  section: "Double Integrals",
+  topic: "Rectangular Regions",
+  title: "Double Integrals over Rectangular Regions",
+  youtubeId: "j4MFHKMkn14",
+  description:
+    "An introduction to setting up and evaluating double integrals over rectangular regions using iterated integrals."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "double-integrals-over-triangular-regions",
+  section: "Double Integrals",
+  topic: "Triangular Regions",
+  title: "Double Integrals over Triangular Regions",
+  youtubeId: "xRdf5GcFMic",
+  description:
+    "An introduction to setting up and evaluating double integrals over triangular regions by identifying appropriate bounds for iterated integration."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "double-integrals-over-general-regions",
+  section: "Double Integrals",
+  topic: "General Regions",
+  title: "Double Integrals over General Regions",
+  youtubeId: "WAuF4nFAsIM",
+  description:
+    "An introduction to setting up and evaluating double integrals over general regions by describing the region with appropriate variable bounds."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "double-integrals-change-order",
+  section: "Double Integrals",
+  topic: "Changing Order of Integration",
+  title: "Double Integrals: Change Order",
+  youtubeId: "bb5Lv9kdCa8",
+  description:
+    "A worked example of changing the order of integration in a double integral by re-describing the same region with reversed bounds."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "double-integrals-with-polar-coordinates",
+  section: "Double Integrals",
+  topic: "Polar Coordinates",
+  title: "Double Integrals with Polar Coordinates",
+  youtubeId: "f0TFvczIwhg",
+  description:
+    "An introduction to setting up and evaluating double integrals in polar coordinates, including the transformation of the region and the area element."
 }
 ];
