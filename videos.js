@@ -882,5 +882,17 @@ const videos = [
   youtubeId: "JRzOF3hV8DA",
   description:
     "An introduction to setting up and evaluating triple integrals using polar coordinates in the xy-plane together with a third variable."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "triple-integrals-with-cylindrical-coordinates",
+  section: "Triple Integrals",
+  topic: "Cylindrical Coordinates",
+  title: "Triple Integrals with Cylindrical Coordinates",
+  youtubeId: "IWu2CodOW4g",
+  description:
+    "An introduction to setting up and evaluating triple integrals in cylindrical coordinates, including the coordinate transformation and volume element."
 }
 ];
