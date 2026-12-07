@@ -497,6 +497,66 @@ const videos = [
     "An introduction to representing functions as power series and using known series to build new power series representations."
 },
   {
+  course: "calculus-2",
+  courseName: "Calculus II",
+  page: "calculus-2.html",
+  id: "building-taylor-series",
+  section: "Taylor Series",
+  topic: "Building Taylor Series",
+  title: "Building Taylor Series",
+  youtubeId: "JMTVebK8uQw",
+  description:
+    "An introduction to building Taylor series from derivatives with emphasis on recognizing the structure of the resulting power series."
+},
+  {
+  course: "calculus-2",
+  courseName: "Calculus II",
+  page: "calculus-2.html",
+  id: "finding-taylor-series-with-known-formula",
+  section: "Taylor Series",
+  topic: "Finding Taylor Series",
+  title: "Finding Taylor Series with Known Formula",
+  youtubeId: "BEeGeqreSnk",
+  description:
+    "A worked introduction to finding Taylor series by starting from a known series formula and modifying it to represent a new function."
+},
+  {
+  course: "calculus-2",
+  courseName: "Calculus II",
+  page: "calculus-2.html",
+  id: "finding-higher-derivatives-using-taylor-series",
+  section: "Taylor Series",
+  topic: "Higher Derivatives",
+  title: "Finding Higher Derivatives Using Taylor Series",
+  youtubeId: "G5IERTp4gno",
+  description:
+    "A worked introduction to using a Taylor series representation to identify higher-order derivatives from the coefficients of the series."
+},
+  {
+  course: "calculus-2",
+  courseName: "Calculus II",
+  page: "calculus-2.html",
+  id: "approximations-and-errors-with-taylor",
+  section: "Taylor Series",
+  topic: "Taylor Approximations and Error",
+  title: "Approximations and Errors with Taylor",
+  youtubeId: "wT0TbKbzOd8",
+  description:
+    "An introduction to using Taylor polynomials for approximation and understanding the error between the approximation and the actual function value."
+},
+  {
+  course: "calculus-2",
+  courseName: "Calculus II",
+  page: "calculus-2.html",
+  id: "applications-of-taylor-series",
+  section: "Taylor Series",
+  topic: "Applications of Taylor Series",
+  title: "Applications of Taylor Series",
+  youtubeId: "LEmTu0Qx8n4",
+  description:
+    "An introduction to applications of Taylor series, including using series representations to approximate functions and solve related calculus problems."
+},
+  {
   course: "calculus-3",
   courseName: "Calculus III",
   page: "calculus-3.html",
