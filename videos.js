@@ -834,5 +834,53 @@ const videos = [
   youtubeId: "f0TFvczIwhg",
   description:
     "An introduction to setting up and evaluating double integrals in polar coordinates, including the transformation of the region and the area element."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "double-integrals-versus-triple-integrals",
+  section: "Triple Integrals",
+  topic: "Double versus Triple Integrals",
+  title: "Double Integrals versus Triple Integrals",
+  youtubeId: "OL32GYD8m1A",
+  description:
+    "A comparison of double and triple integrals, focusing on how the region of integration and the number of variables change when moving from two dimensions to three dimensions."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "triple-integrals-over-boxes",
+  section: "Triple Integrals",
+  topic: "Triple Integrals over Boxes",
+  title: "Triple Integrals over Boxes",
+  youtubeId: "N6-tze_oqSc",
+  description:
+    "An introduction to setting up and evaluating triple integrals over box-shaped regions using iterated integration."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "triple-integrals-over-tetrahedron",
+  section: "Triple Integrals",
+  topic: "Triple Integrals over Tetrahedra",
+  title: "Triple Integrals over Tetrahedron",
+  youtubeId: "K4uHD6QFRrs",
+  description:
+    "An introduction to setting up and evaluating triple integrals over tetrahedral regions by describing the solid with appropriate bounds."
+},
+  {
+  course: "calculus-3",
+  courseName: "Calculus III",
+  page: "calculus-3.html",
+  id: "triple-integrals-with-polar-coordinates",
+  section: "Triple Integrals",
+  topic: "Polar Coordinates",
+  title: "Triple Integrals with Polar Coordinates",
+  youtubeId: "JRzOF3hV8DA",
+  description:
+    "An introduction to setting up and evaluating triple integrals using polar coordinates in the xy-plane together with a third variable."
 }
 ];
